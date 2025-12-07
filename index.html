@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rendimentos Inteligentes</title>
+
+<style>
+    :root {
+        --green: #00ff8c;
+        --gold: #f5d782;
+        --dark: #0c0f0d;
+        --glass: rgba(255,255,255,0.07);
+    }
+
+    body {
+        margin: 0;
+        font-family: "Montserrat", sans-serif;
+        background: linear-gradient(180deg, #0f1512, #0a0d0b);
+        color: white;
+        overflow-x: hidden;
+    }
+
+    header {
+        text-align: center;
+        padding: 40px 20px 20px;
+        animation: fadeIn 1.2s ease;
+    }
+
+    h1 {
+        font-size: 32px;
+        font-weight: 800;
+        color: var(--green);
+        text-shadow: 0 0 12px rgba(0, 255, 140, 0.4);
+        margin-bottom: 8px;
+    }
+
+    p.subtitle {
+        max-width: 800px;
+        margin: auto;
+        opacity: 0.85;
+        font-size: 17px;
+    }
+
+    .hero {
+        width: 92%;
+        max-width: 750px;
+        margin: 35px auto;
+        background: var(--glass);
+        border-radius: 20px;
+        padding: 30px;
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255,255,255,0.08);
+        box-shadow: 0 0 25px rgba(0,0,0,0.35);
+        animation: slideUp 1.2s ease;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+        color: var(--gold);
+        margin-bottom: 15px;
+        text-shadow: 0 0 10px rgba(245, 215, 130, 0.5);
+    }
+
+    .feature {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 18px;
+    }
+
+    .feature-icon {
+        font-size: 26px;
+        color: var(--green);
+        text-shadow: 0 0 10px rgba(0,255,140,0.5);
+    }
+
+    .cta-button {
+        width: 100%;
+        margin-top: 25px;
+        padding: 16px;
+        font-size: 20px;
+        font-weight: 700;
+        text-align: center;
+        border-radius: 15px;
+        border: none;
+        cursor: pointer;
+        background: linear-gradient(135deg, var(--green), #00cc70);
+        color: #000;
+        box-shadow: 0 0 15px rgba(0,255,140,0.4);
+        transition: 0.2s;
+    }
+
+    .cta-button:hover {
+        transform: scale(1.03);
+        box-shadow: 0 0 25px rgba(0,255,140,0.6);
+    }
+
+    /* Telegram box */
+    .telegram-box {
+        text-align: center;
+        margin-top: 20px;
+        padding: 12px;
+        font-size: 15px;
+        border-left: 4px solid var(--green);
+        background: rgba(0,255,120,0.08);
+    }
+
+    footer {
+        text-align: center;
+        padding: 25px;
+        opacity: 0.55;
+        font-size: 13px;
+        max-width: 750px;
+        margin: auto;
+        margin-top: 40px;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideUp {
+        from { opacity: 0; transform: translateY(40px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Rendimentos Inteligentes</h1>
+    <p class="subtitle">
+        Oportunidade privada para líderes e investidores que buscam potencial de crescimento diário. Lançamento dia 8/12.
+    </p>
+</header>
+
+<div class="hero">
+
+    <h2>📈 Projeção: 10% ao dia por 15 dias</h2>
+
+    <div class="feature">
+        <div class="feature-icon">💸</div>
+        <p>
+            Operações automatizadas e estratégias otimizadas para performance potencial.
+        </p>
+    </div>
+
+    <div class="feature">
+        <div class="feature-icon">🔥</div>
+        <p>
+            Afiliados: receba <b>10% sobre os lucros</b> da sua rede em até <b>10 níveis</b>.
+        </p>
+    </div>
+
+    <div class="feature">
+        <div class="feature-icon">🔐</div>
+        <p>
+            Acesso restrito e comunidade privada de investidores.
+        </p>
+    </div>
+
+    <button class="cta-button" onclick="window.location.href='https://t.me/+IRK5MpAmXbNlMTZh'">
+        Entrar no Canal do Telegram 🚀
+    </button>
+
+    <div class="telegram-box">
+        Canal oficial do projeto — atualizações, acesso e suporte.
+    </div>
+</div>
+
+<footer>
+    *Este projeto envolve risco. Resultados passados não garantem rendimentos futuros.  
+    A participação é voluntária e depende da compreensão total do modelo apresentado.
+</footer>
+
+</body>
+</html>
